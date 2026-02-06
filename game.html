@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Quiz Game + Scoreboard</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Mini Quiz Game + Scoreboard App</h1>
+        <div id="scoreboard">Score: <span id="score">0</span></div>
+        
+        <div id="question-box">
+            <h2 id="question-text">Question goes here</h2>
+            <div class="options">
+                <button class="choice-btn" data-choice="A">A</button>
+                <button class="choice-btn" data-choice="B">B</button>
+                <button class="choice-btn" data-choice="C">C</button>
+            </div>
+            <p id="feedback"></p>
+        </div>
+
+        <div class="controls">
+            <button id="next-btn" class="hidden">Next Question</button>
+            <button id="restart-btn" class="hidden">Restart Quiz</button>
+        </div>
+    </div>
+</body>
+    <script src="game.js"></script>
+</body>
+</html>
